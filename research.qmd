@@ -14,6 +14,12 @@ format: html
 ## Working Papers
 
 ::: {.research-item}
+- "Variable Importance Recovery in Tabular Foundation Models: A Simulation Study (2026) (w/ Nicholas Adams-Cohen)"
+  * [IZA Discussion Paper No. 19106](https://www.iza.org/publications/dp/19106); [arXiv:2611.28241](
+https://doi.org/10.48550/arXiv.2611.28241); [appendix](files/var-importance-appendix-v8.pdf)
+:::
+
+::: {.research-item}
 - “Automated Chat Application Surveys Using WhatsApp: Evidence from Panel Surveys and a Mode Experiment” (2022) (w/ J. Fei, J. S. Wolff, M. Hotard, H. Ingham, S. Khanna, D. Lawrence, B. Tesfaye, J. Weinstein, and J. Hainmueller)
     * [IZA Discussion Paper No. 15263](https://www.iza.org/publications/dp/15263).
 :::

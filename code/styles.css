@@ -36,6 +36,45 @@ a:hover {
     text-decoration: underline; /* Add underline on hover for better accessibility */
 }
 
+.methods-map-feature {
+    padding: 1.5rem;
+    margin-bottom: 1.75rem;
+    border: 1px solid #d8e7f8;
+    border-left: 5px solid #2780e3;
+    border-radius: 15px;
+    background-color: #eef5fd;
+}
+
+.methods-map-feature h2 {
+    margin: 0 0 0.5rem;
+    padding-bottom: 0;
+    border-bottom: 0;
+    font-size: 1.6rem;
+}
+
+.methods-map-feature p:last-child {
+    margin-bottom: 0;
+}
+
+.methods-map-feature .btn-primary {
+    background-color: #1f66b5;
+    border-color: #1f66b5;
+    color: #fff;
+    font-weight: 600;
+}
+
+body.quarto-dark .methods-map-feature {
+    background-color: #162a30;
+    border-color: #31515b;
+    border-left-color: #00e0e0;
+}
+
+body.quarto-dark .methods-map-feature .btn-primary {
+    background-color: #00e0e0;
+    border-color: #00e0e0;
+    color: #162a30;
+}
+
 /* Styles for blog post listing items */
 .quarto-post {
     border-radius: 15px; /* Round the corners */

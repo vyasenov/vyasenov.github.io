@@ -25,7 +25,7 @@ Outside of work, I’m an avid mushroom forager and mountain biker—but most of
 
 ******
 
-Oh, and my [Erdős number](https://en.wikipedia.org/wiki/Erd%C5%91s_number){target="_blank"} is $8$.
+Oh, and my [Erdős number](https://en.wikipedia.org/wiki/Erd%C5%91s_number){target="_blank"} is $4$ (Adams-Cohen - Anandkumar - Bollobas - Erdős).
 
 ## Kids Books
 
